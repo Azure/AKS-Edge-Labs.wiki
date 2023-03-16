@@ -15,3 +15,15 @@
 ### What is the pricing model for AKS Edge Essentials? 
 
 * See https://aka.ms/aks-edge/pricing
+
+### What does AKS Edge Essentials use as a container runtime?  
+
+* AKS Edge Essentials uses [containerd](https://containerd.io/) as a container runtime. 
+
+### Is a container registry needed to start k3s in deployment? 
+
+* All of the required containers are already a part of the installer, so access to any container registry is not needed. For custom deployments, pods will need to be downloaded from either a private or public registry depending on the networking scenario. 
+
+### Can containers come from any repo, or do they need to be hosted in AKS? 
+
+* The deployment configuration is provided by the user, and containers can be downloaded from any container registry as long as they are OCI-Compatible. The container image URL is a part of the deployment YAML.
