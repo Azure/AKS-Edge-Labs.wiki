@@ -15,7 +15,3 @@
 ### What is the pricing model for AKS Edge Essentials? 
 
 * See https://aka.ms/aks-edge/pricing
-
-### Is there support for disconnected and intermittent connectivity cases with AKS EE? 
-
-* Connectivity is required once a month to enable billing. 
