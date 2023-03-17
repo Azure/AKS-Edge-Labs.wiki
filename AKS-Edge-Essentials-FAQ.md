@@ -20,7 +20,7 @@
 
 * AKS Edge Essentials uses [containerd](https://containerd.io/) as a container runtime. 
 
-### Is a container registry needed to start and complete AKS Edge Essentials deployment?? 
+### Is a container registry needed to start and complete AKS Edge Essentials deployment?
 
 * All of the required containers are already a part of the installer, so access to any container registry is not needed. For custom deployments, pods will need to be downloaded from either a private or public registry depending on the networking scenario. 
 
