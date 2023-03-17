@@ -1,6 +1,8 @@
 ### What makes AKS Edge Essentials unique?
 
-* AKS Edge Essentials provides an end-to-end Kubernetes orchestration platform on Windows which is supported, patched, and maintained by Microsoft so customers can focus on building business value through modern applications. Bringing cloud native best practices to the edge, AKS Edge Essentials offers kernel to cloud support with a 10-year LTSC on the host and a managed VM running [CBL-Mariner](https://github.com/microsoft/CBL-Mariner) and Kubernetes (K8s or k3s) with modern lifecycle support. The connection to Azure makes the Kernel to cloud support completely under Microsoft as the only supplier. 
+* AKS Edge Essentials provides an end-to-end Kubernetes orchestration platform on Windows which is supported, patched, and maintained by Microsoft so customers can focus on building business value through modern applications. 
+
+*Bringing cloud native best practices to the edge, AKS Edge Essentials offers kernel to cloud support with a 10-year LTSC on the host and a managed VM running [CBL-Mariner](https://github.com/microsoft/CBL-Mariner) and Kubernetes (K8s or k3s) with modern lifecycle support. The connection to Azure makes the Kernel to cloud support completely under Microsoft as the only supplier. 
 
 * Arc tools, and other tools like Endpoint Manager come as added management benefits. 
 
